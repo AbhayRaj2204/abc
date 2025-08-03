@@ -1,0 +1,2 @@
+id,username,email,password,role,status,created_at,updated_at
+1,admin,admin@ethnicnx.com,$2y$10$XDMLcQcnilvvElXHQ6nYEeR/tQCx1U5P4gYDKpdZ71YS/IdYWVcqS,admin,active,"2025-07-29 20:25:25","2025-07-29 20:25:25"
